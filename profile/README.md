@@ -8,20 +8,20 @@
 
 ### 발표 논문
 
-**[Machine-Learning Identification of a Low-Muscle-Mass Phenotype and Possible Sarcopenia Using Clinical and Gait Variables](https://doi.org/10.1080/02701367.2026.2733281)**<br>
-Research Quarterly for Exercise and Sport · 2026 · [ResearchCloud에서 이어보기](https://researchcloud.net/article?doi=10.1080%2F02701367.2026.2733281)
-
 **[HeLP-BAG score: a novel data-driven scoring system for predicting post-operative 30-day mortality using 24-hour preoperative data](https://doi.org/10.1186/s12871-026-03907-8)**<br>
 BMC Anesthesiology · 2026 · [ResearchCloud에서 이어보기](https://researchcloud.net/article?doi=10.1186%2Fs12871-026-03907-8)
-
-**[근감소증의 원인 및 치료](https://doi.org/10.4055/jkoa.2025.60.4.286)**<br>
-대한정형외과학회지 · 2025
 
 **[AI-based prediction of SPPB scores using questionnaires of abilities: findings from the national health and aging trends study](https://doi.org/10.1186/s12911-025-03263-6)**<br>
 BMC Medical Informatics and Decision Making · 2025 · [ResearchCloud에서 이어보기](https://researchcloud.net/article?doi=10.1186%2Fs12911-025-03263-6)
 
 **[A Novel Sarcopenia Screening Approach Using an Osteoporosis-Inspired T-Score Method](https://doi.org/10.3349/ymj.2024.0537)**<br>
 Yonsei Medical Journal · 2025 · [ResearchCloud에서 이어보기](https://researchcloud.net/article?doi=10.3349%2Fymj.2024.0537)
+
+**[Machine-Learning Identification of a Low-Muscle-Mass Phenotype and Possible Sarcopenia Using Clinical and Gait Variables](https://doi.org/10.1080/02701367.2026.2733281)**<br>
+Research Quarterly for Exercise and Sport · 2026 · [ResearchCloud에서 이어보기](https://researchcloud.net/article?doi=10.1080%2F02701367.2026.2733281)
+
+**[근감소증의 원인 및 치료](https://doi.org/10.4055/jkoa.2025.60.4.286)**<br>
+대한정형외과학회지 · 2025
 
 **[Association between osteoporosis under treatment and all-cause and specific-cause mortalities: a nationwide retrospective cohort study in South Korea](https://doi.org/10.1186/s12891-025-08527-w)**<br>
 BMC Musculoskeletal Disorders · 2025 · [ResearchCloud에서 이어보기](https://researchcloud.net/article?doi=10.1186%2Fs12891-025-08527-w)
